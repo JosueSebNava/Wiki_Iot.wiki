@@ -11,6 +11,8 @@ Esta sección describe los componentes físicos utilizados para construir el pro
 
 El ESP32 es un microcontrolador que cuenta con conectividad Wi-Fi y Bluetooth integrada. Será el elemento principal encargado de controlar los sensores y comunicarse con el servidor.
 
+![alt](https://www.tostatronic.com/wp-content/uploads/2022/05/BTESP32S19_2.webp)
+
 ### Función en SmartPark
 
 El ESP32 recibirá las mediciones de los sensores instalados en los espacios de estacionamiento y determinará si cada espacio está ocupado o disponible.
