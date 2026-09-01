@@ -1,5 +1,7 @@
 # SmartPark - Wiki
 
+<img width="1400" height="788" alt="Vista aérea de un estacionamiento" src="https://github.com/user-attachments/assets/dd242653-96c4-41e9-bcd1-9d8613f52dc1" />
+
 Bienvenido a la Wiki de **SmartPark**, un sistema de estacionamiento inteligente basado en tecnologías IoT.
 
 ## Descripción
@@ -27,7 +29,9 @@ El funcionamiento del sistema se divide en las siguientes etapas:
 
 ## Arquitectura general
 
-```text
+<img width="1200" height="700" alt="Arquitectura general de SmartPark" src="https://github.com/user-attachments/assets/28c100a1-286c-4d7f-b579-218675fb6029" />
+
+~~~text
 +----------------------+
 |       VEHÍCULO       |
 +----------+-----------+
@@ -63,7 +67,8 @@ El funcionamiento del sistema se divide en las siguientes etapas:
 +----------------------+
 |      Dashboard       |
 +----------------------+
-```
+~~~
+
 ## Componentes principales
 
 ### Hardware
@@ -92,3 +97,7 @@ El funcionamiento del sistema se divide en las siguientes etapas:
 
 - Git
 - GitHub
+
+## Créditos de imágenes
+
+- Fotografía de portada: Arjun Myanger, Unsplash.
