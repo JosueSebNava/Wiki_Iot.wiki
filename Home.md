@@ -4,9 +4,15 @@ Bienvenido a la Wiki de **SmartPark**, un sistema de estacionamiento inteligente
 
 ## Descripción
 
-SmartPark es un sistema diseñado para monitorear en tiempo real la disponibilidad de espacios de estacionamiento mediante sensores conectados a microcontroladores ESP32..
+SmartPark es un sistema diseñado para monitorear en tiempo real la disponibilidad de espacios de estacionamiento mediante sensores conectados a microcontroladores ESP32.
 
 Los datos obtenidos por los sensores serán transmitidos mediante una red Wi-Fi utilizando el protocolo MQTT. Posteriormente, serán procesados y almacenados en un servidor para que puedan ser consultados mediante una interfaz web.
+
+## Problema que resuelve
+
+En los estacionamientos convencionales, los usuarios deben buscar manualmente un espacio disponible. Esto puede provocar pérdida de tiempo, congestión y un uso poco eficiente de los espacios.
+
+SmartPark automatiza la detección de vehículos y muestra la disponibilidad de cada espacio en tiempo real.
 
 ## Objetivo
 
@@ -16,7 +22,7 @@ Desarrollar un prototipo de estacionamiento inteligente capaz de detectar autom�
 
 El funcionamiento del sistema se divide en las siguientes etapas:
 
-1. Un sensor detecta la presencia o ausencia de un vehículo.
+1. El sensor HC-SR04 detecta la presencia o ausencia de un vehículo.
 2. El ESP32 recibe la información del sensor.
 3. El ESP32 determina el estado del espacio.
 4. La información se transmite mediante Wi-Fi.
@@ -27,64 +33,38 @@ El funcionamiento del sistema se divide en las siguientes etapas:
 
 ## Arquitectura general
 
-```text
-+------------------+
-|     VEHÍCULO     |
-+--------+---------+
-         |
-         v
-+------------------+
-|  Sensor HC-SR04  |
-+--------+---------+
-         |
-         v
-+------------------+
-|      ESP32       |
-+--------+---------+
-         |
-       Wi-Fi
-         |
-         v
-+------------------+
-|  MQTT / Mosquitto|
-+--------+---------+
-         |
-         v
-+------------------+
-|  Spring Boot API |
-+--------+---------+
-         |
-         v
-+------------------+
-|    PostgreSQL    |
-+--------+---------+
-         |
-         v
-+------------------+
-|    Dashboard     |
-+------------------+
-```
----
+Vehículo → Sensor HC-SR04 → ESP32 → Wi-Fi → MQTT/Mosquitto → Spring Boot API → PostgreSQL → Dashboard
+
 ## Componentes principales
 
 ### Hardware
-* ESP32
-* HC-SR04
-* LEDs
-* Resistencias
-* Protoboard
-* Cables Dupont
-* Fuente de alimentación
+
+- ESP32
+- Sensor HC-SR04
+- LEDs
+- Resistencias
+- Protoboard
+- Cables Dupont
+- Fuente de alimentación
+
 ### Software
-* Arduino IDE
-* Mosquitto
-* Spring Boot
-* PostgreSQL
-* Frontend web
-* Tecnologías de comunicación
-* Wi-Fi
-* MQTT
-* HTTP/REST
+
+- Arduino IDE
+- Mosquitto
+- Spring Boot
+- PostgreSQL
+- Frontend web
+- Wi-Fi
+- MQTT
+- HTTP/REST
+
 ## Herramientas de desarrollo
-* Git
-* GitHub
+
+- Git
+- GitHub
+
+## Navegación
+
+- [Componentes de Hardware](Componentes-de-Hardware)
+- [Componentes de Software](Componentes-de-Software)
+- [Comunicación IoT](Comunicaci%C3%B3n-IoT)
