@@ -30,13 +30,15 @@ Posteriormente enviará la información mediante Wi-Fi utilizando el protocolo M
 
 ### Funcionamiento dentro del proyecto
 
+```text
 Sensor
-  |
-  v
+   |
+   v
 ESP32
-  |
-  v
+   |
+   v
 Procesamiento
-  |
-  v
+   |
+   v
 Wi-Fi / MQTT
+```
