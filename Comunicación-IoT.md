@@ -14,17 +14,20 @@ Wi-Fi es una tecnología de comunicación inalámbrica que permite conectar disp
 
 El ESP32 utilizará Wi-Fi para comunicarse con el servidor y transmitir la información obtenida de los sensores.
 
-+--------+
-| ESP32  |
-+---+----+
-    |
-  Wi-Fi
-    v
-+--------+
-| Router |
-+---+----+
-    |
-    v
-+--------+
-|Servidor|
-+--------+
+```text
++----------------+
+|     ESP32      |
++-------+--------+
+        |
+       Wi-Fi
+        |
+        v
++----------------+
+|     Router     |
++-------+--------+
+        |
+        v
++----------------+
+|    Servidor    |
++----------------+
+```
