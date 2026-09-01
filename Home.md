@@ -4,7 +4,7 @@ Bienvenido a la Wiki de **SmartPark**, un sistema de estacionamiento inteligente
 
 ## Descripción
 
-SmartPark es un sistema diseñado para monitorear en tiempo real la disponibilidad de espacios de estacionamiento mediante sensores conectados a microcontroladores ESP32.
+SmartPark es un sistema diseñado para monitorear en tiempo real la disponibilidad de espacios de estacionamiento mediante sensores conectados a microcontroladores ESP32..
 
 Los datos obtenidos por los sensores serán transmitidos mediante una red Wi-Fi utilizando el protocolo MQTT. Posteriormente, serán procesados y almacenados en un servidor para que puedan ser consultados mediante una interfaz web.
 
