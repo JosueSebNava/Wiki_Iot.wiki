@@ -63,7 +63,7 @@ El funcionamiento del sistema se divide en las siguientes etapas:
 +----------------------+
 |      Dashboard       |
 +----------------------+
-
+```
 ## Componentes principales
 
 ### Hardware
