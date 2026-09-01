@@ -2,15 +2,21 @@
 
 Esta sección describe los componentes físicos utilizados para construir el prototipo de SmartPark.
 
+---
+
 ## ESP32
 
 ### Descripción
 
-El ESP32 es un microcontrolador que cuenta con conectividad Wi-Fi y Bluetooth integrada. Es el elemento principal encargado de controlar los sensores y comunicarse con el servidor.
+El ESP32 es un microcontrolador que cuenta con conectividad Wi-Fi y Bluetooth integrada. Será el elemento principal encargado de controlar los sensores y comunicarse con el servidor.
+
+![alt](https://camo.githubusercontent.com/e7e55fe8b2acefd172071229a7100e6f13de1626a05a334663a469196c4f0abe/68747470733a2f2f7777772e746f73746174726f6e69632e636f6d2f77702d636f6e74656e742f75706c6f6164732f323032322f30352f425445535033325331395f322ewebp)
 
 ### Función en SmartPark
 
-El ESP32 recibe las mediciones de los sensores instalados en los espacios de estacionamiento y determina si cada espacio está ocupado o disponible. Posteriormente, envía la información mediante Wi-Fi utilizando el protocolo MQTT.
+El ESP32 recibirá las mediciones de los sensores instalados en los espacios de estacionamiento y determinará si cada espacio está ocupado o disponible.
+
+Posteriormente enviará la información mediante Wi-Fi utilizando el protocolo MQTT.
 
 ### Características relevantes
 
@@ -22,62 +28,15 @@ El ESP32 recibe las mediciones de los sensores instalados en los espacios de est
 - Compatible con Arduino IDE.
 - Bajo consumo energético.
 
-## Sensor HC-SR04
+### Funcionamiento dentro del proyecto
 
-### Descripción
-
-El HC-SR04 es un sensor ultrasónico capaz de medir la distancia entre el sensor y un objeto.
-
-### Función en SmartPark
-
-Se utiliza para detectar la presencia de un vehículo dentro de un espacio de estacionamiento. La distancia medida permite identificar si el espacio está libre u ocupado.
-
-## LEDs
-
-### Descripción
-
-Los LEDs son dispositivos que emiten luz cuando reciben corriente eléctrica.
-
-### Función en SmartPark
-
-Proporcionan una indicación visual del estado del espacio. Por ejemplo, un color puede representar un espacio disponible y otro un espacio ocupado.
-
-## Resistencias
-
-### Descripción
-
-Las resistencias son componentes que limitan el paso de corriente eléctrica.
-
-### Función en SmartPark
-
-Protegen los LEDs y ayudan a controlar la corriente dentro del circuito.
-
-## Protoboard
-
-### Descripción
-
-La protoboard permite conectar componentes electrónicos sin realizar soldaduras permanentes.
-
-### Función en SmartPark
-
-Facilita el armado, la modificación y las pruebas del circuito durante el desarrollo del prototipo.
-
-## Cables Dupont
-
-### Descripción
-
-Los cables Dupont permiten realizar conexiones entre la protoboard, el ESP32 y los sensores.
-
-### Función en SmartPark
-
-Transmiten energía y señales eléctricas entre los diferentes componentes del circuito.
-
-## Fuente de alimentación
-
-### Descripción
-
-La fuente de alimentación proporciona la energía necesaria para que funcione el circuito.
-
-### Función en SmartPark
-
-Suministra corriente al ESP32, al sensor y a los demás componentes electrónicos.
+Sensor
+  |
+  v
+ESP32
+  |
+  v
+Procesamiento
+  |
+  v
+Wi-Fi / MQTT
