@@ -36,6 +36,7 @@ Un broker MQTT funciona como intermediario entre los dispositivos que publican i
 
 Mosquitto recibirá los mensajes enviados por los ESP32 y permitirá que el backend pueda recibirlos.
 
+```text
 ESP32
   |
   | MQTT Publish
@@ -45,3 +46,4 @@ Mosquitto
   | MQTT Subscribe
   v
 Backend
+```
