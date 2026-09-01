@@ -2,15 +2,13 @@
 
 Esta sección describe los componentes físicos utilizados para construir el prototipo de SmartPark.
 
----
-
 ## ESP32
+
+<img width="960" height="737" alt="Placa ESP32" src="https://github.com/user-attachments/assets/2166380d-6f77-488c-b7e3-3a199337006c" />
 
 ### Descripción
 
 El ESP32 es un microcontrolador que cuenta con conectividad Wi-Fi y Bluetooth integrada. Será el elemento principal encargado de controlar los sensores y comunicarse con el servidor.
-
-![alt](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Vklsu_grVk4uQSfnUPxV8Ij7DEKqYk8slAYj-BsIWiFom0mZrsELN0A&s=10)
 
 ### Función en SmartPark
 
@@ -28,9 +26,22 @@ Posteriormente enviará la información mediante Wi-Fi utilizando el protocolo M
 - Compatible con Arduino IDE.
 - Bajo consumo energético.
 
-### Funcionamiento dentro del proyecto
+<img width="960" height="679" alt="Diagrama de pines del ESP32 DevKit V1" src="https://github.com/user-attachments/assets/51ce8d6e-9ad7-4c87-9522-15dcd94ea7ae" />
 
-```text
+## HC-SR04
+
+<img width="960" height="640" alt="Sensor ultrasónico HC-SR04" src="https://github.com/user-attachments/assets/c7675bfa-a064-43ba-b5d6-42e8d5708dfd" />
+
+El HC-SR04 mide la distancia entre el sensor y un objeto. En SmartPark se utilizará para detectar la presencia o ausencia de un vehículo en cada espacio.
+
+## Conexión del prototipo
+
+<img width="1200" height="700" alt="Conexión del HC-SR04 con el ESP32" src="https://github.com/user-attachments/assets/82596a61-3210-4722-898a-66a3089a212b" />
+
+> Confirmar los GPIO del diagrama con el código del proyecto. Si la señal ECHO entrega 5 V, utilizar un divisor de voltaje o conversor de nivel antes de conectarla al ESP32.
+
+## Funcionamiento dentro del proyecto
+
 Sensor
    |
    v
@@ -41,57 +52,9 @@ Procesamiento
    |
    v
 Wi-Fi / MQTT
-```
 
+## Créditos de imágenes
 
-### HC-SR04
-
-### Descripción
-
-El HC-SR04 es un sensor ultrasónico de distancia que permite detectar objetos mediante la emisión y recepción de ondas ultrasónicas. El sensor calcula la distancia al objeto a partir del tiempo que tarda el pulso ultrasónico en regresar después de rebotar sobre una superficie.
-
-### Función en SmartPark
-
-En el proyecto SmartPark, el HC-SR04 se utilizará para detectar la presencia de un vehículo dentro de un espacio de estacionamiento.
-
-Cuando un automóvil se encuentre frente al sensor, la distancia medida disminuirá y el ESP32 podrá determinar que el espacio está ocupado. Cuando no se detecte ningún objeto dentro del rango establecido, el espacio será considerado disponible.
-
-### Características 
-
--Alimentación típica de 5 V.
--Utiliza ondas ultrasónicas para medir distancia.
--Cuenta con terminales VCC, GND, TRIG y ECHO.
--Rango de medición aproximado de 2 cm a 400 cm.
--No requiere contacto físico con el objeto.
--Bajo costo y fácil integración con microcontroladores.
--Adecuado para aplicaciones de detección de presencia.
-
-### Funcionamiento 
-
-```
-ESP32
-  |
-  | Pulso TRIG
-  v
-HC-SR04
-  |
-  | Onda ultrasónica
-  v
-Vehículo
-  |
-  | Eco
-  v
-HC-SR04
-  |
-  | Señal ECHO
-  v
-ESP32
-  |
-  v
-Cálculo de distancia
-  |
-  v
-Espacio ocupado /
-Espacio disponible
-```
-
+- ESP32 Espressif ESP-WROOM-32 Dev Board — Ubahnverleih, CC0, Wikimedia Commons.
+- HC SR04 Ultrasonic Module — Suyash Dwivedi, CC BY-SA 4.0, Wikimedia Commons.
+- DOIT ESP32 DevKit V1 Pinout — Vishnu Maiea, CC BY-SA 4.0, Wikimedia Commons.
