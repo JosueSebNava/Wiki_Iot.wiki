@@ -34,6 +34,28 @@ Posteriormente enviará la información mediante Wi-Fi utilizando el protocolo M
 
 El HC-SR04 mide la distancia entre el sensor y un objeto. En SmartPark se utilizará para detectar la presencia o ausencia de un vehículo en cada espacio.
 
+## Componentes auxiliares
+
+### LED
+
+<img width="960" height="640" alt="LED de 5 mm" src="https://github.com/user-attachments/assets/ea6cc1d6-da05-4155-aa8b-a098a2341a88" />
+
+### Resistencias
+
+<img width="960" height="672" alt="Arreglo de resistencias axiales" src="https://github.com/user-attachments/assets/15134ad3-feff-457f-ac25-e7f4ec259275" />
+
+### Protoboard
+
+<img width="960" height="720" alt="Protoboard" src="https://github.com/user-attachments/assets/19d0ce9e-0f61-4a52-bc17-0dfea0f7a172" />
+
+### Cables Dupont
+
+<img width="960" height="307" alt="Cables Dupont" src="https://github.com/user-attachments/assets/d1ee6563-be40-4553-8759-1a9f9ee926ef" />
+
+### Fuente de alimentación
+
+<img width="960" height="625" alt="Fuente de alimentación USB" src="https://github.com/user-attachments/assets/66041d96-c3d5-4ae5-85b9-2b10e358e2fa" />
+
 ## Conexión del prototipo
 
 <img width="1200" height="700" alt="Conexión del HC-SR04 con el ESP32" src="https://github.com/user-attachments/assets/82596a61-3210-4722-898a-66a3089a212b" />
@@ -58,3 +80,8 @@ Wi-Fi / MQTT
 - ESP32 Espressif ESP-WROOM-32 Dev Board — Ubahnverleih, CC0, Wikimedia Commons.
 - HC SR04 Ultrasonic Module — Suyash Dwivedi, CC BY-SA 4.0, Wikimedia Commons.
 - DOIT ESP32 DevKit V1 Pinout — Vishnu Maiea, CC BY-SA 4.0, Wikimedia Commons.
+- [LED de 5 mm](https://commons.wikimedia.org/wiki/File:5_mm_Red_LED.jpg) — oomlout, CC BY-SA 2.0, Wikimedia Commons.
+- [Arreglo de resistencias](https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg) — Evan-Amos, dominio público, Wikimedia Commons.
+- [Protoboard](https://commons.wikimedia.org/wiki/File:BreadBoard.jpg) — Chuck, dominio público, Wikimedia Commons.
+- [Cables Dupont](https://commons.wikimedia.org/wiki/File:Assorted_Electronic_Jumpers.jpg) — MarcoTangerino, dominio público, Wikimedia Commons.
+- [Fuente de alimentación USB](https://commons.wikimedia.org/wiki/File:CAT-B25-Power-Supply.jpg) — MarcoTangerino, dominio público, Wikimedia Commons.
