@@ -93,11 +93,6 @@ El funcionamiento del sistema se divide en las siguientes etapas:
 - MQTT
 - HTTP/REST
 
-## Herramientas de desarrollo
-
-- Git
-- GitHub
-
 ## Créditos de imágenes
 
 - Fotografía de portada: Arjun Myanger, Unsplash.
