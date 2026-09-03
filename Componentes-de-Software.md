@@ -2,28 +2,6 @@
 
 Esta sección describe las tecnologías de software utilizadas para desarrollar SmartPark.
 
-## Arduino IDE
-
-<img width="960" height="590" alt="Arduino IDE con el ejemplo Blink" src="https://github.com/user-attachments/assets/0073c125-80ce-40a2-b9bf-a85fe7809069" />
-
-> **Descripción:** Captura del entorno Arduino IDE mostrando el ejemplo Blink. Este entorno se utiliza para escribir, compilar y cargar el firmware en el ESP32.
-
-### Descripción
-
-Arduino IDE es un entorno de desarrollo utilizado para programar microcontroladores compatibles con el ecosistema Arduino.
-
-### Función en SmartPark
-
-Será utilizado para desarrollar el firmware del ESP32.
-
-El programa se encargará de:
-
-- Inicializar los sensores.
-- Realizar las mediciones.
-- Determinar el estado de los espacios.
-- Conectarse a la red Wi-Fi.
-- Publicar información mediante MQTT.
-
 ## Mosquitto
 
 <img width="339" height="68" alt="Logotipo de Eclipse Mosquitto" src="https://github.com/user-attachments/assets/e9acfa84-a247-4e58-b829-c0da69d8ae28" />
